@@ -1,6 +1,12 @@
 Cloud Computing:
 	Cloud Computing is the on demand delivery of IT resources (servers, storage, databases, software) over the internet with pay-as-you-go pricing.Enabled by visualization, where a Hypervisor runs multiple Virtual Machines on one physical server.
+Example:
+	Using Google Drive to access files from any device.
 Version Control:
 	Version Control is a system that tracks file modifications over time so you can review history or revert to previous states.
+Example:
+	Using track Changes in Word to review edits made by a classmate. 
 Local Storage VS Cloud Storage:
 	Local storage saves files directly on a physical device's hard drive. whereas cloud storage saves them on remote servers accessed via the internet.
+Example:
+	Saving a file to your laptop hard drive versus keeping it in OneDrive. 
